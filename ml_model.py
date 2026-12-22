@@ -29,7 +29,7 @@ class MLModel:
 
         self.ann = MLPRegressor(hidden_layer_sizes=(20, 10), max_iter=500)
         self.ann.fit(X, y)
-
+#making predictions
     def predict(self, m):
         X = np.array([[int(m['year']), float(m['runtime']), float(m['popularity'])]])
         return self.ann.predict(X)[0]
