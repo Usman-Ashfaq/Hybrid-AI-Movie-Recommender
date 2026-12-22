@@ -28,7 +28,7 @@ def dfs(movies):
     return result
 
 
-
+#A* algorithm
 class AStarSearch:
     def __init__(self, movies):
         self.movies = movies
