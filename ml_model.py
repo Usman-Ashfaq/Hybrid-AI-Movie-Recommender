@@ -20,7 +20,7 @@ class MLModel:
             y.append(float(m['vote_average']))
 
         return np.array(X), np.array(y)
-
+#training model
     def train(self):
         X, y = self.prepare()
 
