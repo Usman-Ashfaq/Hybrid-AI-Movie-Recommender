@@ -1,8 +1,8 @@
-
+#importing library
 import pandas as pd
 
 def load_data():
-    # Loading dataset
+ 
     df = pd.read_csv("tmdb_5000_movies.csv", low_memory=False)
     
     df = df[['title', 'genres', 'release_date', 'runtime', 'vote_average', 'popularity']]
