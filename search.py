@@ -13,7 +13,7 @@ def bfs(movies):
 
     return result
 
-
+#dfs function
 def dfs(movies):
     stack = []
     result = []
