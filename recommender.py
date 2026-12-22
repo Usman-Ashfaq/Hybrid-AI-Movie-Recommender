@@ -7,7 +7,7 @@ from search import bfs, dfs
 class Recommender:
     def __init__(self, movies):
         self.movies = movies
-
+#calling recommend function
     def recommend(self, genre, min_year, max_duration):
 
         # CSP
