@@ -18,4 +18,4 @@ class CSPFilter:
 
             result.append(m)
 
-        return result
+        return result      #returning result
