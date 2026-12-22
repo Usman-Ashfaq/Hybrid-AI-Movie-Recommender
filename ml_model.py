@@ -2,7 +2,7 @@
 import numpy as np
 from sklearn.cluster import KMeans
 from sklearn.neural_network import MLPRegressor
-
+#making model class
 class MLModel:
     def __init__(self, movies):
         self.movies = movies
